@@ -83,7 +83,7 @@ ValidationDemo/
 ├── mainwindow.h / .cpp        ← ЛР15: форма с валидаторами, журнал действий
 └── screenshots/
     └── 01-window.png
-
+```
 
 Разбор ошибок и их решений
 1. QRegularExpressionValidator: No such file.
